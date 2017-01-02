@@ -34,3 +34,5 @@ Source: https://www.quora.com/Why-is-Heroku-so-much-more-popular-than-Google-App
 
 Source: https://www.upguard.com/articles/heroku-appengine
 
+# Building a CRUD Ionic 2 Application with Firebase & AngularFire
+http://www.joshmorony.com/building-a-crud-ionic-2-application-with-firebase-angularfire/
