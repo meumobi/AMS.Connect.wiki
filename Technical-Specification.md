@@ -19,3 +19,11 @@ In order to achieve it we should implement a Dispatcher that will call the corre
 Make Request and Log it
 
 ## Logger Service
+
+# Push local changes
+
+> First, add the modified files to the local git repository:`$ git add .`
+Now commit the changes to the repository:
+`$ git commit -m "Demo"`
+Now deploy, just as you did previously:
+`$ git push heroku master`
