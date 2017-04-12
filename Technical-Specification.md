@@ -42,3 +42,11 @@ date,impressions reçues,impressions prises,revenu,key,inventaire,fillRate,cpm,s
 |key|1113|STRING OR NA||
 |inventaire|AMS Market Place|STRING={AMS Market Place, AdNetwork Fill, Premium}||
 |fillRate|2.15%|PERCENTAGE (2-decimals) OR NA|#num prises/#num reçues|
+|cpm|3.07|FLOAT (2-decimals) OR NA|(revenue / impressions prises)*1000|
+|site|DZFoot|STRING||
+|emplacement|DZFoot_1x1_habillage_RG_ATF|STRING||
+|position|Haut|STRING||
+|format|1600 x 1000|STRING||
+|annonceur|Sublime Skinz|STRING||
+|impressions envoyees|15432|INTEGER OR NA||
+|discrepencies|2.15%|PERCENTAGE (2-decimals) OR NA|(1 - (#impr. reçues / #impr. envoyées) * 100'|
