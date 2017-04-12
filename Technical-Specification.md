@@ -27,3 +27,18 @@ Now commit the changes to the repository:
 `$ git commit -m "Demo"`
 Now deploy, just as you did previously:
 `$ git push heroku master`
+
+# AMS Format
+
+date,impressions reçues,impressions prises,revenu,key,inventaire,fillRate,cpm,site,emplacement,position,format,annonceur,impressions envoyees,discrepencies
+2017-03-01,NA,3511,10.79,1113,AMS Market Place,NA,3.0731985189405,DZFoot,DZFoot_1x1_habillage_RG_ATF,Haut,1600 x 1000,Sublime Skinz,15432,NA
+
+|Field|Example of value|Format|Description|
+|---|---|---|---|
+|date|2017-03-01|YYYY-MM-DD||
+|impressions reçues|10000|INTEGER OR NA||
+|impressions prises|10000|INTEGER OR NA||
+|revenu|10000,90|FLOAT OR NA||
+|key|1113|STRING OR NA||
+|inventaire|AMS Market Place|STRING={AMS Market Place, AdNetwork Fill, Premium}||
+|fillRate|2.15%|PERCENTAGE (2-decimals) OR NA|#num prises/#num reçues|
