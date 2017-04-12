@@ -48,6 +48,6 @@ date,impressions reçues,impressions prises,revenu,key,inventaire,fillRate,cpm,s
 |format|STRING||1600 x 1000|728 x 90|300 x 250|300 x 600|1 x 1|
 |annonceur|STRING||Sublime Skinz|Criteo|Google Adsense|Rubicon|Protest|
 |impressions envoyees|INTEGER OR NA||15432|NA|NA|11283|826|
-|impressions facturables|INTEGER OR NA||/!\|/!\|/!\|/!\|/!\2,083.33|
+|impressions facturables|INTEGER OR NA||/!\ |/!\ |/!\ |/!\ |/!\2,083.33|
 |discrepencies|PERCENTAGE (2-decimals) OR NA|(1 - (#impr. reçues / #impr. envoyées) * 100'|NA|NA|NA|/!\8.3133918284144%|ND|
 |campagne|STRING OR ND||/!\ |/!\ |/!\ |/!\ |Campagne Protest - Fevrier 2017|
