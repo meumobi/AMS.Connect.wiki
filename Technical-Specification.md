@@ -50,4 +50,4 @@ date,impressions reçues,impressions prises,revenu,key,inventaire,fillRate,cpm,s
 |impressions envoyees|INTEGER OR NA||15432|NA|NA|11283|826|
 |impressions facturables|INTEGER OR NA||/!\|/!\|/!\|/!\|/!\2,083.33|
 |discrepencies|PERCENTAGE (2-decimals) OR NA|(1 - (#impr. reçues / #impr. envoyées) * 100'|NA|NA|NA|/!\8.3133918284144%|ND|
-|campagne|STRING OR ND||/!\|/!\|/!\|/!\|Campagne Protest - Fevrier 2017|
+|campagne|STRING OR ND||/!\ |/!\ |/!\ |/!\ |Campagne Protest - Fevrier 2017|
