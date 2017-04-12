@@ -33,7 +33,7 @@ Now deploy, just as you did previously:
 date,impressions reçues,impressions prises,revenu,key,inventaire,fillRate,cpm,site,emplacement,position,format,annonceur,impressions envoyees,discrepencies
 
 |Field|Format|Description|Sublime|Criteo|Adsense|Rubicon|Adtech|
-|---|---|---|---|---|
+|---|---|---|---|---|---|---|---|
 |date|YYYY-MM-DD||2017-03-01|2017-03-01|2017-03-01|2017-03-01|2017-03-01|
 |impressions reçues|INTEGER OR NA||NA|21|42|10345|ND|
 |impressions prises|INTEGER OR NA||3511|0|42|6136|2,083.33|
