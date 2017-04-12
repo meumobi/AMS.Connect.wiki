@@ -31,20 +31,20 @@ Now deploy, just as you did previously:
 # AMS Format
 
 
-|Field|Example of value|Format|Description|Sublime|Criteo|
-|---|---|---|---|---|---|
-|date|2017-03-01|YYYY-MM-DD||2017-03-01|2017-03-01|
-|impressions reçues|10000|INTEGER OR NA||NA|21|
-|impressions prises|10000|INTEGER OR NA|3511|0|
-|revenu|10000,90|FLOAT OR NA||10.79|0|
-|key|1113|STRING OR NA||1113|383686|
-|inventaire|AMS Market Place|STRING={AMS Market Place, AdNetwork Fill, Premium}||AMS Market Place|AdNetwork Fill|
-|fillRate|2.15%|PERCENTAGE (2-decimals) OR NA|#num prises/#num reçues|NA|0%|
-|cpm|3.07|FLOAT (2-decimals) OR NA|(revenue / impressions prises)*1000|/!\3.0731985189405|NA|
-|site|DZFoot|STRING||DZFoot|Mango Surf|
-|emplacement|DZFoot_1x1_habillage_RG_ATF|STRING||DZFoot_1x1_habillage_RG_ATF|MangoSurf_728x90_RG_ATF|
-|position|Haut|STRING||Haut|Haut
-|format|1600 x 1000|STRING||1600 x 1000|728 x 90|
-|annonceur|Sublime Skinz|STRING||Sublime Skinz|Criteo|
-|impressions envoyees|15432|INTEGER OR NA||15432|NA|
-|discrepencies|2.15%|PERCENTAGE (2-decimals) OR NA|(1 - (#impr. reçues / #impr. envoyées) * 100'|NA|NA
+|Field|Format|Description|Sublime|Criteo|
+|---|---|---|---|---|
+|date|YYYY-MM-DD||2017-03-01|2017-03-01|
+|impressions reçues|INTEGER OR NA||NA|21|
+|impressions prises|INTEGER OR NA|3511|0|
+|revenu|FLOAT OR NA||10.79|0|
+|key|STRING OR NA||1113|383686|
+|inventaire|STRING={AMS Market Place, AdNetwork Fill, Premium}||AMS Market Place|AdNetwork Fill|
+|fillRate|PERCENTAGE (2-decimals) OR NA|#num prises/#num reçues|NA|0%|
+|cpm|FLOAT (2-decimals) OR NA|(revenue / impressions prises)*1000|/!\3.0731985189405|NA|
+|site|STRING||DZFoot|Mango Surf|
+|emplacement|STRING||DZFoot_1x1_habillage_RG_ATF|MangoSurf_728x90_RG_ATF|
+|position|STRING||Haut|Haut
+|format|STRING||1600 x 1000|728 x 90|
+|annonceur|STRING||Sublime Skinz|Criteo|
+|impressions envoyees|INTEGER OR NA||15432|NA|
+|discrepencies|PERCENTAGE (2-decimals) OR NA|(1 - (#impr. reçues / #impr. envoyées) * 100'|NA|NA|
